@@ -12,8 +12,8 @@ const path = require("node:path");
 
 // The command line version this launcher runs. The npm package has its own patch line (package.json), so a launcher-only
 // release does not need a new command line.
-const VERSION = "1.1.8";
-const SHA256 = "d8c7e02e64eacf7640c161c226db062b48afe456634cde379dfa52b2decfd9d8";
+const VERSION = "1.2.0";
+const SHA256 = "bab16383c7378ca93cf3680f3a070dacdf1422f12cd1c3f303de40ded99532a0";
 const URL = `https://gilware.com/bumpwise/cli/bumpwise-${VERSION}.jar`;
 
 function fail(message) {
